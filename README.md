@@ -2,7 +2,7 @@
 <h3 align="center">Java Full Stack Developer | Spring Boot | Angular | React | Microservices</h3>
 
 <p align="center">
-  <img src="https://readme-typing-svg.herokuapp.com?color=36BCF7&center=true&vCenter=true&lines=Java+Full+Stack+Developer;Spring+Boot+Developer;Angular+Developer;React+Developer;Backend+Engineer" />
+  <img src="https://readme-typing-svg.herokuapp.com?color=36BCF7&center=true&vCenter=true&lines=Java+Full+Stack+Developer;Angular+Developer;React+Developer;Backend+Engineer" />
 </p>
 
 <p align="center">
