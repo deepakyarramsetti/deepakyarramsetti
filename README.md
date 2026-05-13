@@ -9,10 +9,6 @@
   Passionate Full Stack Developer with experience building scalable, production-ready web applications using Java, Spring Boot, Angular, React, and Microservices.
 </p>
 
-<p align="center">
-  <img src="https://komarev.com/ghpvc/?username=deepakyarramsetti&label=Profile%20Views&color=0e75b6&style=flat" alt="profile views" />
-</p>
-
 ---
 
 ## 🚀 About Me
@@ -26,38 +22,48 @@
 
 ---
 
-## 🛠️ Tech Stack
+# 🛠️ Technical Skills
 
-### 💻 Languages
-<p>
-  <img src="https://skillicons.dev/icons?i=java,js,ts,html,css" />
-</p>
+### Languages
+- Java
+- JavaScript
+- TypeScript
+- SQL
+- HTML5
+- CSS3
 
-### ⚙️ Backend
-<p>
-  <img src="https://skillicons.dev/icons?i=spring,nodejs,express" />
-</p>
+### Backend
+- Spring Boot
+- Spring MVC
+- Spring Security
+- Hibernate
+- REST APIs
+- Microservices
 
-### 🎨 Frontend
-<p>
-  <img src="https://skillicons.dev/icons?i=angular,react,bootstrap" />
-</p>
+### Frontend
+- Angular
+- React.js
+- Bootstrap
 
-### 🗄️ Database
-<p>
-  <img src="https://skillicons.dev/icons?i=postgres,mysql,mongodb" />
-</p>
+### Database
+- PostgreSQL
+- MySQL
+- MongoDB
 
-### ⚡ Tools & DevOps
-<p>
-  <img src="https://skillicons.dev/icons?i=docker,jenkins,git,github,postman,vscode,idea" />
-</p>
+### Tools & DevOps
+- Docker
+- Jenkins
+- Git
+- GitHub
+- Postman
+- VS Code
+- IntelliJ IDEA
 
 ---
 
 # 💼 Experience
 
-## 👨‍💻 Software Engineer — KMSS
+## Software Engineer — KMSS
 📅 Sep 2024 – Present
 
 ### 🚀 Gatnix Timesheet
@@ -81,7 +87,7 @@ Recruitment & interview management platform.
 
 ---
 
-## 🏢 Java Full Stack Intern — Autoliv India Pvt. Ltd
+## Java Full Stack Intern — Autoliv India Pvt. Ltd
 📅 Feb 2024 – Aug 2024
 
 - Developed enterprise-grade Angular & React components
@@ -93,71 +99,39 @@ Recruitment & interview management platform.
 
 # 🚀 Featured Projects
 
-## 🕒 Gatnix Timesheet
+## Gatnix Timesheet
 **Tech Stack:** `Java` `Spring Boot` `Angular` `PostgreSQL` `Docker`
 
-✔️ AI-powered workforce management system  
-✔️ Payroll integration  
-✔️ Multi-level approval workflows  
-✔️ Predictive timesheet autofill  
+- AI-powered workforce management system
+- Payroll integration
+- Multi-level approval workflows
+- Predictive timesheet autofill
 
 ---
 
-## 🎯 Pioneer Coders
+## Pioneer Coders
 **Tech Stack:** `Spring Boot` `Angular` `JWT` `PostgreSQL`
 
-✔️ Recruitment management platform  
-✔️ Quiz assessment engine  
-✔️ Razorpay payment integration  
-✔️ Interview scheduling system  
-
----
-
-# 📊 GitHub Stats
-
-<p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=deepakyarramsetti&show_icons=true&theme=tokyonight" />
-</p>
-
-<p align="center">
-  <img src="https://github-readme-streak-stats.herokuapp.com/?user=deepakyarramsetti&theme=tokyonight" />
-</p>
-
-<p align="center">
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=deepakyarramsetti&layout=compact&theme=tokyonight" />
-</p>
+- Recruitment management platform
+- Quiz assessment engine
+- Razorpay payment integration
+- Interview scheduling system
 
 ---
 
 # 🏆 Certifications
 
-- ✅ Front-End Development — Simplilearn
-- 📚 Oracle Certified Associate Java SE 8 (In Progress)
-- ☁️ AWS Cloud Practitioner (In Progress)
+- Front-End Development — Simplilearn
+- Oracle Certified Associate Java SE 8 (In Progress)
+- AWS Cloud Practitioner (In Progress)
 
 ---
 
 # 🌐 Connect With Me
 
-<p align="left">
-<a href="https://linkedin.com/in/deepakyarramsetti" target="blank">
-<img align="center" src="https://skillicons.dev/icons?i=linkedin" height="40" />
-</a>
-
-<a href="https://github.com/deepakyarramsetti" target="blank">
-<img align="center" src="https://skillicons.dev/icons?i=github" height="40" />
-</a>
-</p>
-
-📧 Email: deepakyarramsetti88@gmail.com
-
----
-
-# 🏆 GitHub Trophies
-
-<p align="center">
-  <img src="https://github-profile-trophy.vercel.app/?username=deepakyarramsetti&theme=tokyonight&row=1&column=6" />
-</p>
+- LinkedIn: https://linkedin.com/in/deepakyarramsetti
+- GitHub: https://github.com/deepakyarramsetti
+- Email: deepakyarramsetti88@gmail.com
 
 ---
 
